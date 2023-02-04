@@ -31,3 +31,5 @@ wiki
 y3nii enfada7naa? 
 
 ضحكت يعني ما حد بخطرله يحكي هون الا احنا فما اظن
+
+bss nkhls e3mali delete page ++++++++ shhhhhu bt3mlii b qusin ?

@@ -12,3 +12,5 @@ hhhhhhhhhhhhhhhhhhhhhh elee 3la yameen shu ?
 
 hhhhhhhhhhhhhhhhhhhh okk khlss hon 
 3amlteeh private??
+
+لا عاملته puplic

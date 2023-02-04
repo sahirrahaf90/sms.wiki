@@ -4,3 +4,6 @@
 bdii adal a3del hon ana??
 
 يعنيييي ااااااااااه
+
+km eshi bdi a7kii 3leeh? 
+hhhhhhhhhhhhhhhhhhhhhh elee 3la yameen shu ? 

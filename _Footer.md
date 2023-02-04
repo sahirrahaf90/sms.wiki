@@ -19,3 +19,6 @@ okk jameeel
 ejat el khrba?
 
 لا لسا
+
+اسمعيييي هاد لما يكون puplic بقدر اعمل wiki 
+اما لما يكون privet مابقدر
